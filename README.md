@@ -1,62 +1,24 @@
-<div align="center">
-  <a href="https://github.com/ragyashraf">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Ragy+Ashraf;AI+Engineer+%26+Bot+Developer;Roblox+Systems+Creator;Building+Smart+Automation&center=true&width=500&height=50&color=33dbff"/>
-  </a>
-</div>
+# Ragy Meseha
 
----
+Software development student at SAIT in Calgary. I make games, developer tools and websites, and I co-founded [Noctis Nova](https://noctisnova.com), a web design studio.
 
-### 🌐 **About Me**
+## Projects
 
-> **"Build things that feel alive."** ⚡
+**[FILE 13](https://store.steampowered.com/app/5527560)** (Steam)  
+A psychological horror game played entirely on a fake Egyptian desktop. You recover deleted files to find a missing woman. Solo project, playable in English and Egyptian Arabic.
 
-I am a **Full-Stack Problem Solver** focused on creating intelligent automation and robust backend systems. Whether it's designing complex game logic for Roblox, training AI models for interactive bots, or architecting scalable microservices, I build tools that adapt and perform.
+**[dead-doctor](https://github.com/noctisnovastudio/dead-doctor)** (JavaScript, npm)  
+A command-line tool that finds dead files, unused exports and unused dependencies in TypeScript and Next.js projects. Try it with `npx dead-doctor`.
 
-* 🔭 I’m currently working on **Advanced AI Bot Frameworks & Roblox Combat Logic**.
-* ⚙️ I prioritize **performance, cross-platform integration, and modular architecture**.
+**[TicTac Throwdown](https://github.com/ragyashraf/MobileDemo)** (TypeScript, React Native, Expo)  
+An Android game built by a team of three. I wrote the game rules, the three-level computer opponent, the tests for both, and the light and dark themes.
 
----
+## What I work with
 
-### 💻 **The Arsenal (Tech Stack)**
+- **Languages:** TypeScript, JavaScript, Java, C#, C++, Python, Lua, Rust, SQL
+- **Web and mobile:** React, React Native, Node.js, Supabase
+- **Services:** AWS, Twilio, Stripe
 
-| **Core Languages** | **AI, Data & Backend** | **Game Dev & Platforms** | **Tools & DevOps** |
-| :---: | :---: | :---: | :---: |
-| ![Python](https://skillicons.dev/icons?i=python&theme=dark) ![C++](https://skillicons.dev/icons?i=cpp&theme=dark) | ![Flask](https://skillicons.dev/icons?i=flask&theme=dark) ![NodeJS](https://skillicons.dev/icons?i=nodejs&theme=dark) | ![Lua](https://skillicons.dev/icons?i=lua&theme=dark) ![Roblox](https://img.shields.io/badge/Roblox-Studio-000000?style=flat-square&logo=roblox&logoColor=white) | ![Git](https://skillicons.dev/icons?i=git&theme=dark) ![GitHub](https://skillicons.dev/icons?i=github&theme=dark) |
-| ![Java](https://skillicons.dev/icons?i=java&theme=dark) ![JS](https://skillicons.dev/icons?i=js&theme=dark) | ![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark) ![Express](https://skillicons.dev/icons?i=express&theme=dark) | ![Discord](https://skillicons.dev/icons?i=discord&theme=dark) ![Bots](https://img.shields.io/badge/bot-development-5865F2?style=flat-square&logo=discord&logoColor=white)| ![VSCode](https://skillicons.dev/icons?i=vscode&theme=dark) ![Replit](https://skillicons.dev/icons?i=replit&theme=dark) |
+## Contact
 
----
-
-### 🚀 **Featured Projects & Work**
-
-| Project Category | Focus Area | Status |
-| :--- | :--- | :--- |
-| **🤖 AI Bot Frameworks** | Advanced response engines for Discord, automation logic, and model integration. | *Active* |
-| **🕹️ Roblox Systems** | Complex Lua engineering: XP systems, secure Datastores, shops, and combat logic. | *Active* |
-| **🛠️ Developer Utilities** | Command-line automation tools, image processors, and data snipe tools. | *Maintained* |
-| **📡 Backend APIs** | Python + Node.js microservices creating dashboards and data connection points. | *Active* |
-
----
-
-<div align="center">
-
-<div align="center">
-
-### 📡 **Connect & Contact**
-
-<a href="mailto:ragyashrafhelmy@gmail.com">
-  <img src="https://img.shields.io/badge/Email-ragyashrafhelmy%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://discord.com/users/ragyitsme">
-  <img src="https://img.shields.io/badge/Discord-ragyitsme-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-</a>
-
-<a href="https://ragy.me">
-  <img src="https://img.shields.io/badge/Website-ragy.me-33dbff?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a>
-
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=ragyashraf&color=blueviolet&style=flat-square&label=Profile+Views" />
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/ragy-meseha) | [ragyashrafhelmy@gmail.com](mailto:ragyashrafhelmy@gmail.com)
